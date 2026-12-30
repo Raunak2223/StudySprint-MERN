@@ -1,0 +1,17 @@
+{
+  "name": "studysprint-mern",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "esbuild client.jsx --bundle --minify --outfile=bundle.js",
+    "start": "npm run build && node server.js",
+    "test": "node --test validation.test.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "express": "^5.1.0",
+    "mongodb": "^6.15.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}
